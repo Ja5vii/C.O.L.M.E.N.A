@@ -1,0 +1,355 @@
+{
+  "nodes": [
+    {
+      "id": "00_Queen/active_plan",
+      "title": "active_plan",
+      "path": "00_Queen/active_plan.md",
+      "links_count": 4
+    },
+    {
+      "id": "00_Queen/dashboard",
+      "title": "dashboard",
+      "path": "00_Queen/dashboard.md",
+      "links_count": 16
+    },
+    {
+      "id": "00_Queen/metrics",
+      "title": "metrics",
+      "path": "00_Queen/metrics.md",
+      "links_count": 2
+    },
+    {
+      "id": "00_Queen/routing_policy",
+      "title": "routing_policy",
+      "path": "00_Queen/routing_policy.md",
+      "links_count": 2
+    },
+    {
+      "id": "01_Logbook/2026-12-31",
+      "title": "2026-12-31",
+      "path": "01_Logbook/2026-12-31.md",
+      "links_count": 2
+    },
+    {
+      "id": "01_Logbook/2027-01-01",
+      "title": "2027-01-01",
+      "path": "01_Logbook/2027-01-01.md",
+      "links_count": 4
+    },
+    {
+      "id": "02_Decisions/ADR-001-init",
+      "title": "ADR-001-init",
+      "path": "02_Decisions/ADR-001-init.md",
+      "links_count": 4
+    },
+    {
+      "id": "02_Decisions/ADR-002-model-routing",
+      "title": "ADR-002-model-routing",
+      "path": "02_Decisions/ADR-002-model-routing.md",
+      "links_count": 1
+    },
+    {
+      "id": "03_Agents/architect",
+      "title": "architect",
+      "path": "03_Agents/architect.md",
+      "links_count": 3
+    },
+    {
+      "id": "03_Agents/coder",
+      "title": "coder",
+      "path": "03_Agents/coder.md",
+      "links_count": 3
+    },
+    {
+      "id": "03_Agents/queen",
+      "title": "queen",
+      "path": "03_Agents/queen.md",
+      "links_count": 3
+    },
+    {
+      "id": "03_Agents/researcher",
+      "title": "researcher",
+      "path": "03_Agents/researcher.md",
+      "links_count": 3
+    },
+    {
+      "id": "03_Agents/reviewer",
+      "title": "reviewer",
+      "path": "03_Agents/reviewer.md",
+      "links_count": 3
+    },
+    {
+      "id": "04_Knowledge/architecture_overview",
+      "title": "architecture_overview",
+      "path": "04_Knowledge/architecture_overview.md",
+      "links_count": 3
+    },
+    {
+      "id": "04_Knowledge/glossary",
+      "title": "glossary",
+      "path": "04_Knowledge/glossary.md",
+      "links_count": 0
+    },
+    {
+      "id": "04_Knowledge/lessons_learned",
+      "title": "lessons_learned",
+      "path": "04_Knowledge/lessons_learned.md",
+      "links_count": 1
+    },
+    {
+      "id": "05_Runs/run_index",
+      "title": "run_index",
+      "path": "05_Runs/run_index.md",
+      "links_count": 0
+    },
+    {
+      "id": "06_Prompts/system_queen",
+      "title": "system_queen",
+      "path": "06_Prompts/system_queen.md",
+      "links_count": 0
+    },
+    {
+      "id": "06_Prompts/system_reviewer",
+      "title": "system_reviewer",
+      "path": "06_Prompts/system_reviewer.md",
+      "links_count": 0
+    },
+    {
+      "id": "99_Templates/adr_template",
+      "title": "adr_template",
+      "path": "99_Templates/adr_template.md",
+      "links_count": 0
+    },
+    {
+      "id": "99_Templates/lesson_template",
+      "title": "lesson_template",
+      "path": "99_Templates/lesson_template.md",
+      "links_count": 0
+    },
+    {
+      "id": "99_Templates/run_report_template",
+      "title": "run_report_template",
+      "path": "99_Templates/run_report_template.md",
+      "links_count": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "00_Queen/active_plan",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "00_Queen/active_plan",
+      "target": "00_Queen/routing_policy"
+    },
+    {
+      "source": "00_Queen/active_plan",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "00_Queen/active_plan",
+      "target": "05_Runs/run_index"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "00_Queen/active_plan"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "00_Queen/hive_map.canvas"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "00_Queen/metrics"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "00_Queen/routing_policy"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "02_Decisions/ADR-001-init"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "02_Decisions/ADR-002-model-routing"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "03_Agents/architect"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "03_Agents/coder"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "03_Agents/queen"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "03_Agents/researcher"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "03_Agents/reviewer"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "04_Knowledge/architecture_overview"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "04_Knowledge/glossary"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "04_Knowledge/lessons_learned"
+    },
+    {
+      "source": "00_Queen/dashboard",
+      "target": "05_Runs/run_index"
+    },
+    {
+      "source": "00_Queen/metrics",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "00_Queen/metrics",
+      "target": "05_Runs/run_index"
+    },
+    {
+      "source": "00_Queen/routing_policy",
+      "target": "00_Queen/metrics"
+    },
+    {
+      "source": "00_Queen/routing_policy",
+      "target": "02_Decisions/ADR-002-model-routing"
+    },
+    {
+      "source": "01_Logbook/2026-12-31",
+      "target": "00_Queen/active_plan"
+    },
+    {
+      "source": "01_Logbook/2026-12-31",
+      "target": "02_Decisions/ADR-001-init"
+    },
+    {
+      "source": "01_Logbook/2027-01-01",
+      "target": "00_Queen/active_plan"
+    },
+    {
+      "source": "01_Logbook/2027-01-01",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "01_Logbook/2027-01-01",
+      "target": "00_Queen/routing_policy"
+    },
+    {
+      "source": "01_Logbook/2027-01-01",
+      "target": "02_Decisions/ADR-001-init"
+    },
+    {
+      "source": "02_Decisions/ADR-001-init",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "02_Decisions/ADR-001-init",
+      "target": "02_Decisions/ADR-002-model-routing"
+    },
+    {
+      "source": "02_Decisions/ADR-001-init",
+      "target": "04_Knowledge/architecture_overview"
+    },
+    {
+      "source": "02_Decisions/ADR-001-init",
+      "target": "wiki-links"
+    },
+    {
+      "source": "02_Decisions/ADR-002-model-routing",
+      "target": "00_Queen/routing_policy"
+    },
+    {
+      "source": "03_Agents/architect",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "03_Agents/architect",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "03_Agents/architect",
+      "target": "04_Knowledge/lessons_learned"
+    },
+    {
+      "source": "03_Agents/coder",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "03_Agents/coder",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "03_Agents/coder",
+      "target": "04_Knowledge/lessons_learned"
+    },
+    {
+      "source": "03_Agents/queen",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "03_Agents/queen",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "03_Agents/queen",
+      "target": "04_Knowledge/lessons_learned"
+    },
+    {
+      "source": "03_Agents/researcher",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "03_Agents/researcher",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "03_Agents/researcher",
+      "target": "04_Knowledge/lessons_learned"
+    },
+    {
+      "source": "03_Agents/reviewer",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "03_Agents/reviewer",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "03_Agents/reviewer",
+      "target": "04_Knowledge/lessons_learned"
+    },
+    {
+      "source": "04_Knowledge/architecture_overview",
+      "target": "00_Queen/dashboard"
+    },
+    {
+      "source": "04_Knowledge/architecture_overview",
+      "target": "01_Logbook/2027-01-01"
+    },
+    {
+      "source": "04_Knowledge/architecture_overview",
+      "target": "02_Decisions/ADR-001-init"
+    },
+    {
+      "source": "04_Knowledge/lessons_learned",
+      "target": "01_Logbook/2027-01-01"
+    }
+  ],
+  "updated_at": "2027-01-01T22:53:26.735185900+00:00"
+}

@@ -1,0 +1,182 @@
+{
+  "nodes": [
+    {
+      "id": "grp-command",
+      "type": "group",
+      "label": "👑 Command Layer (The Queen)",
+      "x": -100,
+      "y": -260,
+      "width": 720,
+      "height": 220,
+      "color": "2"
+    },
+    {
+      "id": "node-dashboard",
+      "type": "file",
+      "file": "00_Queen/dashboard.md",
+      "x": -70,
+      "y": -210,
+      "width": 210,
+      "height": 140
+    },
+    {
+      "id": "node-plan",
+      "type": "file",
+      "file": "00_Queen/active_plan.md",
+      "x": 160,
+      "y": -210,
+      "width": 210,
+      "height": 140
+    },
+    {
+      "id": "node-routing",
+      "type": "file",
+      "file": "00_Queen/routing_policy.md",
+      "x": 390,
+      "y": -210,
+      "width": 210,
+      "height": 140
+    },
+    {
+      "id": "grp-workers",
+      "type": "group",
+      "label": "🐝 Workers (Multi-Model Swarm)",
+      "x": -180,
+      "y": 40,
+      "width": 880,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "node-researcher",
+      "type": "file",
+      "file": "03_Agents/researcher.md",
+      "x": -150,
+      "y": 90,
+      "width": 190,
+      "height": 120
+    },
+    {
+      "id": "node-architect",
+      "type": "file",
+      "file": "03_Agents/architect.md",
+      "x": 60,
+      "y": 90,
+      "width": 190,
+      "height": 120
+    },
+    {
+      "id": "node-coder",
+      "type": "file",
+      "file": "03_Agents/coder.md",
+      "x": 270,
+      "y": 90,
+      "width": 190,
+      "height": 120
+    },
+    {
+      "id": "node-reviewer",
+      "type": "file",
+      "file": "03_Agents/reviewer.md",
+      "x": 480,
+      "y": 90,
+      "width": 190,
+      "height": 120
+    },
+    {
+      "id": "grp-memory",
+      "type": "group",
+      "label": "🍯 Shared Memory & Flight Recorder",
+      "x": -100,
+      "y": 320,
+      "width": 720,
+      "height": 210,
+      "color": "4"
+    },
+    {
+      "id": "node-adr",
+      "type": "file",
+      "file": "02_Decisions/ADR-001-init.md",
+      "x": -70,
+      "y": 370,
+      "width": 210,
+      "height": 130
+    },
+    {
+      "id": "node-lessons",
+      "type": "file",
+      "file": "04_Knowledge/lessons_learned.md",
+      "x": 160,
+      "y": 370,
+      "width": 210,
+      "height": 130
+    },
+    {
+      "id": "node-logbook",
+      "type": "file",
+      "file": "01_Logbook/2027-01-01.md",
+      "x": 390,
+      "y": 370,
+      "width": 210,
+      "height": 130
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "node-plan",
+      "fromSide": "bottom",
+      "toNode": "node-researcher",
+      "toSide": "top",
+      "label": "gather"
+    },
+    {
+      "id": "e2",
+      "fromNode": "node-plan",
+      "fromSide": "bottom",
+      "toNode": "node-architect",
+      "toSide": "top",
+      "label": "design"
+    },
+    {
+      "id": "e3",
+      "fromNode": "node-routing",
+      "fromSide": "bottom",
+      "toNode": "node-coder",
+      "toSide": "top",
+      "label": "route"
+    },
+    {
+      "id": "e4",
+      "fromNode": "node-routing",
+      "fromSide": "bottom",
+      "toNode": "node-reviewer",
+      "toSide": "top",
+      "label": "audit"
+    },
+    {
+      "id": "e5",
+      "fromNode": "node-architect",
+      "fromSide": "bottom",
+      "toNode": "node-adr",
+      "toSide": "top",
+      "label": "writes ADR"
+    },
+    {
+      "id": "e6",
+      "fromNode": "node-reviewer",
+      "fromSide": "bottom",
+      "toNode": "node-lessons",
+      "toSide": "top",
+      "label": "records"
+    },
+    {
+      "id": "e7",
+      "fromNode": "node-coder",
+      "fromSide": "bottom",
+      "toNode": "node-logbook",
+      "toSide": "top",
+      "label": "logs"
+    }
+  ]
+}

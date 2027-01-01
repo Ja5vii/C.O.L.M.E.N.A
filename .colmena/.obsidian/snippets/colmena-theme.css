@@ -1,0 +1,21 @@
+/* C.O.L.M.E.N.A. Obsidian Visual Snippet */
+body {
+  --colmena-gold: #f59e0b;
+  --colmena-cyan: #06b6d4;
+  --colmena-emerald: #10b981;
+  --colmena-purple: #a855f7;
+}
+
+.markdown-rendered h1 {
+  border-bottom: 2px solid var(--colmena-gold);
+  padding-bottom: 0.25rem;
+}
+
+.markdown-rendered table {
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.markdown-rendered th {
+  background-color: rgba(245, 158, 11, 0.14);
+}

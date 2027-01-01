@@ -1,0 +1,39 @@
+hive:
+  name: C.O.L.M.E.N.A
+  vault_path: ./.colmena
+  obsidian_links: true
+  ai_mode: hybrid
+
+budget:
+  max_cost_per_run_usd: 0.50
+  daily_limit_usd: 5.00
+  prefer_local: true
+
+models:
+  local_fast:
+    provider: ollama
+    base_url: http://localhost:11434
+    model: qwen2.5-coder:7b
+    max_tokens: 4096
+  cloud_balanced:
+    provider: anthropic
+    api_key_env: ANTHROPIC_API_KEY
+    model: claude-sonnet-latest
+    max_tokens: 8192
+
+agents:
+  queen:
+    model: cloud_balanced
+    role: "Decompose goals, enforce budgets, resolve conflicts, and update active_plan.md."
+  researcher:
+    model: local_fast
+    role: "Gather repository context, search existing notes, and avoid redundant reads."
+  architect:
+    model: cloud_balanced
+    role: "Design system architecture, define interfaces, and author ADRs in 02_Decisions/."
+  coder:
+    model: local_fast
+    role: "Implement minimal, tested changes aligned with active ADRs."
+  reviewer:
+    model: cloud_balanced
+    role: "Audit security, edge cases, token efficiency, and regressions."

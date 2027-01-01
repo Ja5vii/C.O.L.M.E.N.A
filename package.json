@@ -1,0 +1,38 @@
+{
+  "name": "colmena-cli",
+  "version": "0.1.0",
+  "description": "Collective Orchestrator for LLM Minds, External Notes & Agents",
+  "type": "module",
+  "bin": {
+    "colmena": "./dist/cli.js"
+  },
+  "scripts": {
+    "build:rust": "cargo build --release --manifest-path crates/colmena-core/Cargo.toml",
+    "build:ts": "tsc",
+    "build": "npm run build:rust && npm run build:ts",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "multi-agent",
+    "orchestrator",
+    "obsidian",
+    "markdown",
+    "rust",
+    "local-first"
+  ],
+  "author": "Ja5vii and J5 Studio",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.0",
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

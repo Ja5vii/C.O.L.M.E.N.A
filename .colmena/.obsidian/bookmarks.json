@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "title": "🐝 Command Center",
+      "path": "00_Queen/dashboard.md"
+    },
+    {
+      "type": "file",
+      "title": "🗺️ Hive Architecture Canvas",
+      "path": "00_Queen/hive_map.canvas"
+    },
+    {
+      "type": "file",
+      "title": "👑 Active Plan",
+      "path": "00_Queen/active_plan.md"
+    },
+    {
+      "type": "file",
+      "title": "🚦 Routing Policy",
+      "path": "00_Queen/routing_policy.md"
+    },
+    {
+      "type": "file",
+      "title": "📜 Logbook (2027-01-01)",
+      "path": "01_Logbook/2027-01-01.md"
+    },
+    {
+      "type": "file",
+      "title": "🚀 Run Index",
+      "path": "05_Runs/run_index.md"
+    }
+  ]
+}
